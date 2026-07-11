@@ -4,15 +4,11 @@
 <tr>
 <td width="58%" valign="top">
 
-Also known as **louielau0610**.
+Currently a Statistics · Machine Learning · Quantitative Research student
 
-I'm interested in **quantitative research, robotics, perception, and reliable systems**.
+A *quant researcher / quant developer* in the future
 
-I enjoy turning noisy data and uncertain signals into systems that can be measured, tested, and understood.
-
-Currently building toward a future where code meets markets, machines, and measurable decisions.
-
-> Build carefully. Measure honestly. Stay curious.
+> 天厄我以遇，吾亨吾道以通之
 
 </td>
 <td width="42%" valign="top">
@@ -25,4 +21,4 @@ Currently building toward a future where code meets markets, machines, and measu
 
 ## Achievements & Publications
 
-- 🥈 **Kaggle Silver Medal** · *2026 Neuro Golf* · Neuroscience & machine learning
+- 🥈 **Kaggle Silver Medal** · *2026 Neuro Golf* · machine learning
