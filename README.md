@@ -22,3 +22,7 @@ Currently building toward a future where code meets markets, machines, and measu
 </td>
 </tr>
 </table>
+
+## Achievements & Publications
+
+- 🥈 **Kaggle Silver Medal** · *2026 Neuro Golf* · Neuroscience & machine learning
