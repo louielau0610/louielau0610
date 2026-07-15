@@ -19,8 +19,6 @@ A *quant researcher / quant developer* in the future
   🏋️‍♂️ Training models and shoulders
 </p>
 
-> 天厄我以遇，吾亨吾道以通之
-
 </td>
 <td width="42%" valign="top">
 
