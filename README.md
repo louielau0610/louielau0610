@@ -29,7 +29,3 @@ A *quant researcher / quant developer* in the future
 </td>
 </tr>
 </table>
-
-## Achievements & Publications
-
-- 🥈 **Kaggle Silver Medal** · *2026 NeuroGolf* · machine learning
