@@ -1,29 +1,11 @@
-# I'm Louie
+# Hi, I'm Louie 👋
 
-<table>
-<tr>
-<td width="58%" valign="top">
+I'm an undergraduate with a background in statistics. I build and test navigation systems for legged robots.
 
-Currently a Statistics · Machine Learning · Quantitative Research student
+### What I'm working on
 
-A *quant researcher / quant developer* in the future
+- **Bio-inspired navigation:** Exploring how fruit fly circuits can inspire lightweight controllers for obstacle avoidance.
 
-<p align="left">
-  <strong>Current Focus</strong><br>
-  🤖 Robotics / ML · <em>Statistical learning &amp; robust validation</em><br>
-  📈 Quant research &amp; backtesting
-  <br><br>
-  <strong>Tech Stack</strong><br>
-  <code>Python</code> <code>R</code> <code>PyTorch</code> <code>ROS 2</code>
-  <br><br>
-  🏋️‍♂️ Training models and shoulders
-</p>
+I also enjoy quantitative research and backtesting. Most days I'm working with Python, ROS 2, MuJoCo, or PyTorch.
 
-</td>
-<td width="42%" valign="top">
-
-<img src="./assets/profile-banner.png" width="100%" alt="Louie's future quant workspace overlooking Manhattan">
-
-</td>
-</tr>
-</table>
+*Training models and shoulders.*
