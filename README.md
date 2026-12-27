@@ -1,4 +1,4 @@
-# Zihan (Louie) Liu
+# Louie Lau
 
 I build and evaluate machine learning systems for robotics and computer vision. My background is in statistics, and I’m particularly interested in how predictions change when sensor inputs are noisy or decisions arrive late.
 
@@ -23,11 +23,6 @@ How closely does a robot follow its commanded speed? The toolkit separates measu
 **Vision-language inference.** I implemented batched inference for image regions and wrote regression tests to compare batched and individual predictions, detect incomplete outputs and check evaluation metadata.
 
 **[Kaggle · Wellbore geology prediction](https://github.com/yxwu666/kaggle-GOHII).** I contributed two open pull requests. The [validation pipeline](https://github.com/yxwu666/kaggle-GOHII/pull/2) separates training and validation wells and reports both overall and per-well RMSE. The [reproduction audit](https://github.com/yxwu666/kaggle-GOHII/pull/1) documents which public baselines could be run locally and which required additional artifacts.
-
-## Preprints
-
-- [GAUGE](https://arxiv.org/abs/2609.32154) · Choosing calibration trials with a Bayesian model of robot motion.
-- [FutureRay](https://arxiv.org/abs/2609.32158) · Predicting how much room a quadruped will have to maneuver.
 
 I also work on [360° camera processing](https://github.com/louielau0610/insta360-x5-360-pipeline) and enjoy quantitative research and backtesting.
 
